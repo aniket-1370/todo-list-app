@@ -35,6 +35,7 @@ Add screenshots of your application in the `screenshots` folder.
 
 ## Project Structure
 
+```text
 todo-list-app/
 │
 ├── index.html
@@ -44,13 +45,15 @@ todo-list-app/
 └── screenshots/
     ├── todo-home.png
     └── todo-tasks.png
+```
 
 ## How to Run Locally
 
 1. Clone the repository:
 
-   git clone https://github.com/aniket-1370/todo-list-app.git
-   
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/todo-list-app.git
+   ```
 
 2. Open the project folder:
 
@@ -85,6 +88,9 @@ todo-list-app/
 
 **Aniket Kumar**
 
-- GitHub: https://github.com/aniket-1370    
+- GitHub: https://github.com/aniket-1370
+- LinkedIn: https://www.linkedin.com/in/aniket-kumar-5387942a3/
+
+---
 
 If you find this project useful, feel free to explore the repository!
