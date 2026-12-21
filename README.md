@@ -4,11 +4,9 @@ A simple, responsive, and user-friendly Todo List application built using **HTML
 
 ## Live Demo
 
-Add your deployed application link here.
+https://aniket-1370.github.io/todo-list-app/
 
-## Screenshots
-
-Add screenshots of your application in the `screenshots` folder.
+## Screenshots 
 
 ![Todo List Home](screenshots/todo-home.png)
 
@@ -89,7 +87,6 @@ todo-list-app/
 **Aniket Kumar**
 
 - GitHub: https://github.com/aniket-1370
-- LinkedIn: https://www.linkedin.com/in/aniket-kumar-5387942a3/
 
 ---
 
