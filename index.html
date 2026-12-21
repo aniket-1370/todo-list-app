@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TodoList</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Simple Todo List</h1>
+    <p>Welcome to this todo list.</p>
+
+    <!-- Task Counter Dashboard -->
+    <div id="task-stats">
+        <div class="stat-card total">
+            <h2 id="total-count">0</h2>
+            <p>Total Tasks</p>
+        </div>
+        <div class="stat-card completed">
+            <h2 id="completed-count">0</h2>
+            <p>Completed</p>
+        </div>
+        <div class="stat-card pending">
+            <h2 id="pending-count">0</h2>
+            <p>Pending</p>
+        </div>
+    </div>
+
+    <!-- Input Section -->
+    <div class="todo-input-container">
+        <input
+            type="text"
+            id="todo-input"
+            placeholder="Enter a todo and press Add or Enter"
+        >
+        <button id="add-btn">+ Add</button>
+    </div>
+
+    <!-- Todo List Header -->
+    <div class="todo-header">
+        <h2>My Tasks</h2>
+        <button id="clear-btn">Clear All</button>
+    </div>
+    <ul id="todo-list"></ul>
+    <p id="empty-message">
+        No tasks yet! Add a new task to get started.
+    </p>
+    <script src="script.js"></script>
+</body>
+</html>
